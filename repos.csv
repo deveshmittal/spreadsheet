@@ -1,0 +1,308 @@
+name,description,language,stars,forks,private,fork,archived,created_at,updated_at,pushed_at,url
+dynamo,A Datacenter Scale Distributed Inference Serving Framework,Rust,0,0,False,True,False,2026-05-22,2026-05-22,2026-05-22,https://github.com/deveshmittal/dynamo
+helix,Helix: a next-generation VCS with code review built-in. Design doc + MVP CLI.,Go,0,0,False,False,False,2026-05-09,2026-05-09,2026-05-09,https://github.com/deveshmittal/helix
+earth-globe,"Google Earth-style interactive 3D globe — Go backend, Three.js frontend",JavaScript,0,0,False,False,False,2026-04-26,2026-04-26,2026-04-26,https://github.com/deveshmittal/earth-globe
+prox-challenge,,,0,0,False,True,False,2026-05-22,2026-05-22,2026-04-02,https://github.com/deveshmittal/prox-challenge
+r8,R8 clone,Java,0,0,False,False,False,2026-01-15,2026-01-15,2026-01-15,https://github.com/deveshmittal/r8
+AndroidSkeleton,Self updating android skeletojn,Kotlin,0,0,False,False,False,2025-12-08,2025-12-09,2025-12-09,https://github.com/deveshmittal/AndroidSkeleton
+compose-worksheet-blog,,Kotlin,0,0,False,False,False,2025-12-09,2025-12-09,2025-12-09,https://github.com/deveshmittal/compose-worksheet-blog
+SpotifyClone,,Kotlin,0,0,False,False,False,2025-12-08,2025-12-08,2025-12-08,https://github.com/deveshmittal/SpotifyClone
+adventofcode2025,,Kotlin,0,0,False,False,False,2025-12-08,2025-12-08,2025-12-08,https://github.com/deveshmittal/adventofcode2025
+Crane,Working crane app,Kotlin,0,0,False,False,False,2025-12-08,2025-12-08,2025-12-08,https://github.com/deveshmittal/Crane
+charts,📈 Charts made with Jetpack Compose – Multiplatform support: 📱🌐💻,Kotlin,0,0,False,True,False,2026-01-07,2026-03-11,2025-11-02,https://github.com/deveshmittal/charts
+pdfs,"Technically-oriented PDF Collection (Papers, Specs, Decks, Manuals, etc)",HTML,0,0,False,True,False,2025-12-03,2025-12-03,2025-10-18,https://github.com/deveshmittal/pdfs
+Wan2.2,Wan: Open and Advanced Large-Scale Video Generative Models,Python,0,0,False,True,False,2025-07-29,2025-07-29,2025-07-29,https://github.com/deveshmittal/Wan2.2
+trial_room,"Use AI to preview how garments look on you directly on product pages from Amazon and Coupang. Upload your photo, click ""Try On,"" and see it live — right on the website. Built with Hugging Face Kolors and a secure Flask backend.",JavaScript,0,0,False,True,False,2025-04-16,2025-04-16,2025-04-13,https://github.com/deveshmittal/trial_room
+awesome-cursorrules,📄 A curated list of awesome .cursorrules files,,0,0,False,True,False,2025-03-18,2025-03-18,2025-03-18,https://github.com/deveshmittal/awesome-cursorrules
+cmrf,,HTML,0,0,False,False,False,2025-03-10,2025-03-10,2025-03-10,https://github.com/deveshmittal/cmrf
+cs523proj,,Kotlin,0,0,True,False,False,2024-09-20,2025-03-10,2024-09-23,https://github.com/deveshmittal/cs523proj
+penpot,Penpot: The open-source design tool for design and code collaboration,Clojure,0,0,False,True,False,2024-08-11,2024-08-11,2024-08-09,https://github.com/deveshmittal/penpot
+Qwen,The official repo of Qwen (通义千问) chat & pretrained large language model proposed by Alibaba Cloud.,Python,0,0,False,True,False,2024-07-01,2024-07-01,2024-06-27,https://github.com/deveshmittal/Qwen
+oppa,,JavaScript,0,0,False,False,False,2024-05-31,2024-06-12,2024-06-12,https://github.com/deveshmittal/oppa
+miu,Test,,0,0,True,False,False,2024-04-10,2024-04-10,2024-04-10,https://github.com/deveshmittal/miu
+practice,,,0,0,False,False,False,2024-04-03,2024-04-03,2024-04-03,https://github.com/deveshmittal/practice
+pkl,A configuration as code language with rich validation and tooling.,Java,0,0,False,True,False,2024-03-05,2024-03-05,2024-03-04,https://github.com/deveshmittal/pkl
+blackbird,The new social hummingbird,,0,0,False,False,False,2024-03-01,2024-03-01,2024-03-03,https://github.com/deveshmittal/blackbird
+haze,A blurring modifier for Compose,Kotlin,0,0,False,True,False,2023-12-10,2023-12-10,2023-12-09,https://github.com/deveshmittal/haze
+GetIMEPhoneticName,Fixes for  https://github.com/googlesamples/gboard-dev-samples,Java,0,0,False,False,False,2023-12-03,2023-12-03,2023-12-03,https://github.com/deveshmittal/GetIMEPhoneticName
+SpinningNumbersViewCompose,Spinning Numbers Like Ticker (Robinhood),,0,0,False,False,False,2023-11-28,2023-11-28,2023-11-28,https://github.com/deveshmittal/SpinningNumbersViewCompose
+chess,Chess in Compose,Kotlin,0,0,False,False,False,2023-11-28,2023-11-28,2023-11-28,https://github.com/deveshmittal/chess
+renovate,Universal dependency update tool that fits into your workflows.,TypeScript,0,0,False,True,False,2023-11-22,2023-11-22,2023-11-22,https://github.com/deveshmittal/renovate
+media3-migration.sh,,Shell,0,0,False,False,False,2023-11-20,2023-11-20,2023-11-20,https://github.com/deveshmittal/media3-migration.sh
+gradle-recipes,Ready-to-use recipes for common build customizations that showcase the Android Gradle plugin's public APIs and DSL.,Kotlin,0,0,False,True,False,2023-11-20,2023-11-20,2023-11-20,https://github.com/deveshmittal/gradle-recipes
+SlackCloneMultiplatform.,Slack Clone,Kotlin,1,0,False,False,False,2023-11-13,2023-11-15,2023-11-15,https://github.com/deveshmittal/SlackCloneMultiplatform.
+leetcode_kotlin,Leetcode practise on Kotlin,,0,0,False,False,False,2023-11-15,2023-11-15,2023-11-15,https://github.com/deveshmittal/leetcode_kotlin
+kill_gradle.sh,Kill Gradle script set up as executable to avoid chmod + x,Shell,0,0,False,False,False,2023-11-11,2023-11-11,2023-11-11,https://github.com/deveshmittal/kill_gradle.sh
+grpc,"The C based gRPC (C++, Python, Ruby, Objective-C, PHP, C#)",C++,0,0,False,True,False,2023-11-11,2023-11-11,2023-11-11,https://github.com/deveshmittal/grpc
+grpc-kotlin,Kotlin gRPC implementation. HTTP/2 based RPC,Kotlin,0,0,False,True,False,2023-11-11,2023-11-11,2023-11-06,https://github.com/deveshmittal/grpc-kotlin
+twitter-clone,Twitter (X.com) clone in Jetpack compose,Kotlin,0,0,False,False,False,2023-11-06,2023-11-06,2023-11-06,https://github.com/deveshmittal/twitter-clone
+practise-jetpack-compose,,Kotlin,0,0,False,False,False,2023-11-04,2023-11-04,2023-11-04,https://github.com/deveshmittal/practise-jetpack-compose
+gradle-properties-plugin,Gradle plugin to simplify loading project properties from external environment specific files,Groovy,0,0,False,True,False,2023-11-15,2023-11-15,2023-10-08,https://github.com/deveshmittal/gradle-properties-plugin
+testing,,JavaScript,0,0,True,False,False,2023-05-19,2023-05-19,2023-06-21,https://github.com/deveshmittal/testing
+testing-mac,,Objective-C,0,0,True,False,False,2023-06-13,2023-06-13,2023-06-13,https://github.com/deveshmittal/testing-mac
+chatapp,Chat appl using react native and xmpp,Java,0,0,True,False,False,2023-06-02,2023-06-02,2023-06-02,https://github.com/deveshmittal/chatapp
+android-dependency-injection-performance,[NOT MAINTAINED] Measure the performance of several Dependency Injection frameworks in different devices,Kotlin,0,0,False,True,False,2023-11-27,2023-11-27,2023-04-10,https://github.com/deveshmittal/android-dependency-injection-performance
+reacttestone,,JavaScript,0,0,False,False,False,2020-05-11,2020-05-11,2023-01-05,https://github.com/deveshmittal/reacttestone
+testwiseApp,,Kotlin,0,0,False,False,False,2022-01-18,2022-01-18,2022-01-18,https://github.com/deveshmittal/testwiseApp
+compose-samples,Official Jetpack Compose samples.,Kotlin,0,0,False,True,False,2022-01-08,2022-01-08,2022-01-07,https://github.com/deveshmittal/compose-samples
+smartShows,Smart Booking App,Kotlin,0,0,False,False,False,2021-09-13,2021-09-13,2021-09-13,https://github.com/deveshmittal/smartShows
+ForgetMeNot,A flashcard app for Android.,Kotlin,0,0,False,True,False,2021-06-07,2021-06-07,2021-05-29,https://github.com/deveshmittal/ForgetMeNot
+chatapplication,,Java,0,0,True,False,False,2021-02-18,2021-02-18,2021-02-18,https://github.com/deveshmittal/chatapplication
+Switcher,Android implementation of switch animation from Oleg Frolov,Kotlin,0,0,False,True,False,2021-08-26,2021-08-26,2021-01-02,https://github.com/deveshmittal/Switcher
+recompose,recompose is a tool for converting Android layouts in XML to Kotlin code using Jetpack Compose.,Kotlin,0,0,False,True,False,2022-01-15,2022-01-15,2020-11-24,https://github.com/deveshmittal/recompose
+vosk-android-demo,Offline speech recognition for Android with Vosk library.,Java,0,0,False,True,False,2020-11-25,2020-11-25,2020-11-05,https://github.com/deveshmittal/vosk-android-demo
+tigase-server,"Highly optimized, extremely modular and very flexible XMPP/Jabber server",Java,0,0,False,True,False,2020-11-04,2020-11-04,2020-11-02,https://github.com/deveshmittal/tigase-server
+SendBird-Android,Sendbird Android Sample. Please visit https://community.sendbird.com for any questions!,Java,0,0,False,True,False,2020-10-22,2020-10-22,2020-10-20,https://github.com/deveshmittal/SendBird-Android
+moment,Tracker for stock tickers,Kotlin,0,0,False,False,False,2021-10-21,2023-03-25,2020-09-25,https://github.com/deveshmittal/moment
+WeatherApp,,Kotlin,0,0,False,False,False,2020-08-08,2020-08-08,2020-08-08,https://github.com/deveshmittal/WeatherApp
+lychee,Byte Sized Videos,Kotlin,0,0,True,False,False,2020-07-18,2020-07-23,2020-07-28,https://github.com/deveshmittal/lychee
+Free-Web-VPN-,Free Web VPn,Java,0,0,True,False,False,2020-07-28,2020-07-28,2020-07-28,https://github.com/deveshmittal/Free-Web-VPN-
+TruecallerTest,,HTML,0,0,True,False,False,2020-07-27,2020-07-27,2020-07-27,https://github.com/deveshmittal/TruecallerTest
+javacpp-presets,The missing Java distribution of native C++ libraries,Java,0,0,False,True,False,2020-07-19,2020-07-19,2020-07-18,https://github.com/deveshmittal/javacpp-presets
+fastlane-droid,An android repo that demonstrates the use of Fastlane to Automate the Android Build and Release Process,Kotlin,0,0,False,True,False,2020-07-19,2020-07-19,2020-07-09,https://github.com/deveshmittal/fastlane-droid
+my-moments,Instagram Clone - Cloning Instagram for learning purpose,Java,0,0,False,True,False,2020-08-01,2020-08-01,2020-06-28,https://github.com/deveshmittal/my-moments
+wire-android-reloaded,WIP Experiment,Kotlin,0,0,False,False,False,2020-06-15,2020-06-18,2020-06-15,https://github.com/deveshmittal/wire-android-reloaded
+AarogyaSetu_Android,Aarogya Setu Android app native code,Java,1,0,False,True,False,2020-05-26,2020-05-26,2020-05-26,https://github.com/deveshmittal/AarogyaSetu_Android
+pose-animator,,JavaScript,0,0,False,True,False,2020-05-19,2020-05-19,2020-05-13,https://github.com/deveshmittal/pose-animator
+wire-android,:phone: Wire for Android,Scala,0,0,False,True,False,2020-05-03,2020-05-03,2020-05-03,https://github.com/deveshmittal/wire-android
+teach-yourself-code,"Learn to program platform. Being built with Next.js (React), Apollo-GraphQL, and Bulma.",JavaScript,0,0,False,True,False,2020-05-03,2020-05-03,2020-05-02,https://github.com/deveshmittal/teach-yourself-code
+wire-ios,📱 Wire for iOS (iPhone and iPad),Swift,0,0,False,True,False,2020-05-03,2020-05-03,2020-05-02,https://github.com/deveshmittal/wire-ios
+OpenSimpleLidar,Open Source scanning laser rangefinder,C,0,0,False,True,False,2020-05-05,2020-05-05,2020-05-01,https://github.com/deveshmittal/OpenSimpleLidar
+CoronavirusTrack,,Kotlin,0,0,False,False,False,2020-04-06,2020-04-08,2020-04-08,https://github.com/deveshmittal/CoronavirusTrack
+iosched,The Google I/O 2014 Android App,Kotlin,0,0,False,True,False,2015-07-27,2020-03-29,2020-04-05,https://github.com/deveshmittal/iosched
+YourDigitalSelf,"YourDigitalSelf is an Android mobile device application that gathers and integrates personal digital traces into coherent groupings that share a common theme, task or goal.",Java,0,0,False,True,False,2021-01-17,2021-01-17,2020-03-26,https://github.com/deveshmittal/YourDigitalSelf
+workchat,Workchat is a collaboration tool for frontline workers,Kotlin,0,0,False,False,False,2020-03-23,2020-03-27,2020-03-23,https://github.com/deveshmittal/workchat
+WhatsApp-Clone-Android,"Tutorial which teaches you how to build a whatsapp chat clone on android using Kotlin, viewmodels, navigation component and Stream",Kotlin,0,0,False,True,False,2020-03-11,2020-03-11,2020-02-26,https://github.com/deveshmittal/WhatsApp-Clone-Android
+githubproj,Template,Kotlin,0,0,True,False,False,2019-11-05,2020-05-16,2019-11-05,https://github.com/deveshmittal/githubproj
+puppeteer-screenshot,,JavaScript,0,0,False,True,False,2019-11-02,2019-11-02,2019-10-25,https://github.com/deveshmittal/puppeteer-screenshot
+EasyTrade,"A clone of the popular stock-trading app Robinhood, allowing for the simulation of trades for all stocks listed on the NASDAQ and NYSE exchanges, using real-time market data",Ruby,0,0,False,True,False,2019-11-06,2019-11-06,2019-10-20,https://github.com/deveshmittal/EasyTrade
+ReactNativeAssignment,React Native Plugger between Android & iOS,JavaScript,0,0,True,False,False,2019-09-16,2019-09-16,2019-09-24,https://github.com/deveshmittal/ReactNativeAssignment
+MyCirclesLife,,JavaScript,0,0,True,False,False,2019-09-09,2019-09-11,2019-09-23,https://github.com/deveshmittal/MyCirclesLife
+react-native-airbnb-clone,Airbnb clone app using React Native & Redux,JavaScript,0,0,False,True,False,2019-09-20,2019-09-20,2019-09-14,https://github.com/deveshmittal/react-native-airbnb-clone
+Weather,,Kotlin,0,0,True,False,False,2019-06-09,2019-07-26,2019-07-30,https://github.com/deveshmittal/Weather
+flipper,A desktop debugging platform for mobile developers.,JavaScript,0,0,False,True,False,2019-05-10,2019-05-10,2019-05-10,https://github.com/deveshmittal/flipper
+daily-coding-problem,Solutions to problems sent by dailycodingproblem.com,Python,0,0,False,True,False,2019-05-10,2021-11-15,2019-03-20,https://github.com/deveshmittal/daily-coding-problem
+BotContentFiller,,Kotlin,0,0,False,True,False,2019-11-17,2019-11-17,2018-12-29,https://github.com/deveshmittal/BotContentFiller
+TgBot,,Python,0,0,False,True,False,2019-11-17,2019-11-17,2018-11-18,https://github.com/deveshmittal/TgBot
+servicefocus-android,,Java,0,0,False,True,False,2020-04-12,2020-04-12,2018-11-04,https://github.com/deveshmittal/servicefocus-android
+chat21-android-demo,Android chat demo app with Chat21 SDK for Firebase,Java,0,0,False,True,False,2020-03-08,2020-03-08,2018-09-30,https://github.com/deveshmittal/chat21-android-demo
+jadx,Dex to Java decompiler,Java,0,0,False,True,False,2018-08-22,2018-08-22,2018-08-22,https://github.com/deveshmittal/jadx
+weex-devtools-android,Weex devtools is a custom devtools for weex that implements Chrome Debugging Protocol,JavaScript,0,0,False,True,False,2018-05-23,2018-05-23,2018-05-17,https://github.com/deveshmittal/weex-devtools-android
+EasyVPN-Free,Open source Android application on base of OpenVPN and VpnGate projects,Java,0,0,False,True,False,2020-07-28,2020-07-28,2018-05-05,https://github.com/deveshmittal/EasyVPN-Free
+Competitive-Programming,This is a collection of useful Competitive Programming material!,Java,0,0,False,True,False,2018-04-09,2018-04-09,2018-04-09,https://github.com/deveshmittal/Competitive-Programming
+Android-Login-Screen,,Java,0,0,False,True,False,2020-04-12,2020-04-12,2018-03-24,https://github.com/deveshmittal/Android-Login-Screen
+quickstart-python,,Python,0,1,False,True,False,2018-03-21,2018-03-21,2018-03-21,https://github.com/deveshmittal/quickstart-python
+plot-plugin,Jenkins plot plugin,Java,0,0,False,True,False,2018-01-30,2018-01-30,2018-01-24,https://github.com/deveshmittal/plot-plugin
+RIBs,Uber's cross-platform mobile architecture.,Java,0,0,False,True,False,2017-11-05,2017-11-05,2017-11-05,https://github.com/deveshmittal/RIBs
+example-lottie,,Java,0,0,False,False,False,2017-08-15,2017-08-15,2017-08-15,https://github.com/deveshmittal/example-lottie
+stardust,,,0,0,False,False,False,2017-07-09,2017-07-09,2017-07-09,https://github.com/deveshmittal/stardust
+python-twitter,A Python wrapper around the Twitter API.,Python,0,0,False,True,False,2017-07-11,2017-07-11,2017-05-25,https://github.com/deveshmittal/python-twitter
+android-architecture,A collection of samples to discuss and showcase different architectural tools and patterns for Android apps.,,0,0,False,True,False,2017-07-11,2019-09-26,2017-05-05,https://github.com/deveshmittal/android-architecture
+legacy-homebrew,:skull: The former home of Homebrew,Ruby,0,0,False,True,False,2017-05-25,2017-05-25,2017-01-10,https://github.com/deveshmittal/legacy-homebrew
+RPTrello,,Java,0,0,False,False,False,2016-06-22,2016-06-22,2016-06-13,https://github.com/deveshmittal/RPTrello
+guava,Google Core Libraries for Java 6+,Java,0,0,False,True,False,2016-06-06,2016-06-06,2016-06-05,https://github.com/deveshmittal/guava
+android-job,Android library to handle jobs in the background.,Java,0,0,False,True,False,2016-05-16,2016-05-16,2016-05-16,https://github.com/deveshmittal/android-job
+android-gif-drawable,Views and Drawable for displaying animated GIFs on Android,Java,0,0,False,True,False,2016-05-15,2016-05-15,2016-05-15,https://github.com/deveshmittal/android-gif-drawable
+ExoMedia,An Android ExoPlayer wrapper to simplify Audio and Video implementations,Java,0,0,False,True,False,2016-05-12,2016-05-12,2016-05-07,https://github.com/deveshmittal/ExoMedia
+RxGroups,Easily group RxJava Observables together and tie them to your Android Activity lifecycle,Java,0,0,False,True,False,2016-05-14,2016-05-14,2016-05-07,https://github.com/deveshmittal/RxGroups
+Jinq,LINQ-style queries for Java 8,Java,0,0,False,True,False,2016-05-16,2016-05-16,2016-04-24,https://github.com/deveshmittal/Jinq
+fastlane,Connect all iOS and Android deployment tools into one streamlined workflow,Ruby,0,0,False,True,False,2016-04-09,2016-04-09,2016-04-09,https://github.com/deveshmittal/fastlane
+realm-java,Realm is a mobile database: a replacement for SQLite & ORMs,Java,0,0,False,True,False,2016-04-09,2016-04-09,2016-04-09,https://github.com/deveshmittal/realm-java
+DeepLinkDispatch,"A simple, annotation-based library for making deep link handling better on Android",Java,0,0,False,True,False,2016-04-09,2016-04-09,2016-04-04,https://github.com/deveshmittal/DeepLinkDispatch
+Xtendroid,Xtendroid is a DSL (domain-specific language) for Android that greatly reduces boilerplate code while providing great tooling support,Xtend,0,0,False,True,False,2016-03-24,2016-03-24,2016-03-24,https://github.com/deveshmittal/Xtendroid
+java-design-patterns,Design patterns implemented in Java,Java,0,0,False,True,False,2016-03-21,2016-03-21,2016-03-21,https://github.com/deveshmittal/java-design-patterns
+react-cardstack,,JavaScript,0,0,False,True,False,2016-04-01,2016-04-01,2016-03-19,https://github.com/deveshmittal/react-cardstack
+auto,A collection of source code generators for Java.,Java,0,0,False,True,False,2016-03-13,2016-03-13,2016-03-11,https://github.com/deveshmittal/auto
+cwac-cam2,"Android Camera API, Made Better. Again.",Java,0,0,False,True,False,2016-03-10,2019-03-05,2016-03-03,https://github.com/deveshmittal/cwac-cam2
+DouBanYueDu,豆瓣阅读反编译代码，导入as报错，仅供研究之用,Java,1,0,False,True,False,2019-04-07,2019-04-07,2016-02-18,https://github.com/deveshmittal/DouBanYueDu
+hotels,,Java,0,0,False,True,False,2016-02-19,2016-02-19,2016-02-03,https://github.com/deveshmittal/hotels
+dev-summit-architecture-demo,The demo application that we've used in the Architecture Talk @ Android Dev Summit 2015,Java,0,0,False,True,False,2016-02-04,2016-02-04,2016-02-02,https://github.com/deveshmittal/dev-summit-architecture-demo
+dalvik-dx,A standalone packaging of AOSP's platform/dalvik dx library.,Shell,1,0,False,True,False,2016-01-26,2016-01-26,2016-01-26,https://github.com/deveshmittal/dalvik-dx
+CreditCardView,CreditCardView is an Android library that allows developers to create the UI which replicates an actual Credit Card.,Java,0,0,False,True,False,2016-04-09,2016-04-09,2016-01-26,https://github.com/deveshmittal/CreditCardView
+frodo,Android Library for Logging RxJava Observables and Subscribers.,Java,0,0,False,True,False,2016-01-26,2016-01-26,2016-01-23,https://github.com/deveshmittal/frodo
+Android-CleanArchitecture,This is a sample app that is part of a series of blog posts I have written about how to architect an android application using Uncle Bob's clean architecture approach.,Java,0,0,False,True,False,2016-01-26,2016-01-26,2016-01-20,https://github.com/deveshmittal/Android-CleanArchitecture
+auto-value-parcel,An Android Parcelable extension for Google's AutoValue.,Java,0,0,False,True,False,2016-01-10,2016-01-10,2015-12-30,https://github.com/deveshmittal/auto-value-parcel
+specenergocontrol,,Java,0,0,False,True,False,2019-11-17,2019-11-17,2015-12-20,https://github.com/deveshmittal/specenergocontrol
+platform_frameworks_base,,Java,0,0,False,True,False,2015-11-25,2016-08-28,2015-11-25,https://github.com/deveshmittal/platform_frameworks_base
+okhttp,An HTTP+SPDY client for Android and Java applications.,Java,0,0,False,True,False,2015-11-22,2015-11-22,2015-11-22,https://github.com/deveshmittal/okhttp
+osstrich,Open Source Software Task Robot Indestructible Computer Hero,Java,0,0,False,True,False,2015-11-22,2015-11-22,2015-11-22,https://github.com/deveshmittal/osstrich
+hound,Lightning fast code searching made easy,JavaScript,0,0,False,True,False,2015-11-22,2019-04-12,2015-11-22,https://github.com/deveshmittal/hound
+PocketHub,PocketHub Android App,Java,0,0,False,True,False,2015-11-22,2015-11-22,2015-11-22,https://github.com/deveshmittal/PocketHub
+palettehelper,Utility Android app for generating color palettes of images using the Palette library. Written in Kotlin.,Kotlin,0,0,False,True,False,2015-11-22,2015-11-22,2015-11-22,https://github.com/deveshmittal/palettehelper
+RxPalette,RxJava bindings for the Palette library on Android,Java,0,0,False,True,False,2015-11-22,2015-11-22,2015-11-22,https://github.com/deveshmittal/RxPalette
+wire,"Clean, lightweight protocol buffers for Android and Java.",Java,0,0,False,True,False,2015-11-22,2015-11-22,2015-11-22,https://github.com/deveshmittal/wire
+retrofit,"Type-safe HTTP client for Android and Java by Square, Inc.",Java,0,0,False,True,False,2015-11-22,2015-11-22,2015-11-21,https://github.com/deveshmittal/retrofit
+metrics,Metrics Query Engine,Go,0,0,False,True,False,2015-11-22,2015-11-22,2015-11-20,https://github.com/deveshmittal/metrics
+plaid,,Java,0,0,False,True,False,2015-11-22,2021-01-25,2015-11-20,https://github.com/deveshmittal/plaid
+picasso,A powerful image downloading and caching library for Android,Java,0,0,False,True,False,2015-11-22,2015-11-22,2015-11-18,https://github.com/deveshmittal/picasso
+AndroidMvc,Android MVC / MVVM framework,Java,0,0,False,True,False,2015-11-20,2015-11-20,2015-11-18,https://github.com/deveshmittal/AndroidMvc
+codemod,Codemod is a tool/library to assist you with large-scale codebase refactors that can be partially automated but still require human oversight and occasional intervention. Codemod was developed at Facebook and released as open source.,Python,0,0,False,True,False,2015-11-22,2021-06-10,2015-11-17,https://github.com/deveshmittal/codemod
+open-source-android-apps,Open-Source Android Apps,,0,0,False,True,False,2015-11-22,2015-11-22,2015-11-17,https://github.com/deveshmittal/open-source-android-apps
+spoon,Distributing instrumentation tests to all your Androids.,HTML,0,0,False,True,False,2015-11-22,2015-11-22,2015-11-16,https://github.com/deveshmittal/spoon
+RoboBinding,A data-binding Presentation Model(MVVM) framework for the Android platform.,Java,0,0,False,True,False,2015-11-20,2015-11-20,2015-11-16,https://github.com/deveshmittal/RoboBinding
+Telegram,Telegram for Android source,C,0,0,False,True,False,2015-11-22,2015-11-22,2015-11-16,https://github.com/deveshmittal/Telegram
+leakcanary,A memory leak detection library for Android and Java.,Java,0,0,False,True,False,2015-11-22,2015-11-22,2015-11-16,https://github.com/deveshmittal/leakcanary
+dagger,A fast dependency injector for Android and Java.,Java,0,0,False,True,False,2015-11-20,2015-11-20,2015-11-16,https://github.com/deveshmittal/dagger
+assertj-android,A set of AssertJ helpers geared toward testing Android.,Java,0,0,False,True,False,2015-11-22,2015-11-22,2015-11-15,https://github.com/deveshmittal/assertj-android
+StayConnected,,,0,0,False,False,False,2015-11-13,2015-11-13,2015-11-13,https://github.com/deveshmittal/StayConnected
+apkToSource,,,0,0,False,False,False,2015-11-13,2015-11-13,2015-11-13,https://github.com/deveshmittal/apkToSource
+lol-dr,EZ,Java,1,0,False,True,False,2016-01-18,2018-11-19,2015-11-12,https://github.com/deveshmittal/lol-dr
+tensorflow,Open source software library for numerical computation using data flow graphs.,C++,0,0,False,True,False,2015-11-12,2015-11-12,2015-11-12,https://github.com/deveshmittal/tensorflow
+duktape-android,The Duktape embeddable Javascript engine packaged for Android.,JavaScript,0,0,False,True,False,2015-11-22,2020-08-18,2015-11-12,https://github.com/deveshmittal/duktape-android
+AndroidAssetStudio,A set of web-based tools for generating graphics and other assets that would eventually be in an Android application's res/ directory.,JavaScript,0,0,False,True,False,2015-11-22,2015-11-22,2015-11-10,https://github.com/deveshmittal/AndroidAssetStudio
+otto,An enhanced Guava-based event bus with emphasis on Android support.,Java,0,0,False,True,False,2015-11-22,2015-11-22,2015-11-08,https://github.com/deveshmittal/otto
+android-linear-layout-manager,Linear Layout Manager which supports WRAP_CONTENT,Java,0,0,False,True,False,2015-12-18,2015-12-18,2015-11-05,https://github.com/deveshmittal/android-linear-layout-manager
+moshi,A modern JSON library for Android and Java.,Java,0,0,False,True,False,2015-11-22,2015-11-22,2015-11-05,https://github.com/deveshmittal/moshi
+screenshot-tests-for-android,screenshot-test-for-android is a library that can generate fast deterministic screenshots while running instrumentation tests in android.,Java,0,0,False,True,False,2015-11-05,2015-11-05,2015-11-04,https://github.com/deveshmittal/screenshot-tests-for-android
+myappNew,,Java,0,0,False,False,False,2015-11-04,2015-11-04,2015-11-04,https://github.com/deveshmittal/myappNew
+webmaker-android,Webmaker for Android,Java,0,0,False,True,False,2015-11-05,2015-11-05,2015-11-03,https://github.com/deveshmittal/webmaker-android
+book-notes,Notes from books that I've read.,,0,0,False,True,False,2015-11-12,2015-11-08,2015-11-01,https://github.com/deveshmittal/book-notes
+Design_More_R,,Java,1,0,False,True,False,2016-02-01,2016-02-01,2015-10-29,https://github.com/deveshmittal/Design_More_R
+statsd-jvm-profiler,Simple JVM Profiler Using StatsD,Java,0,0,False,True,False,2015-11-22,2015-11-22,2015-10-28,https://github.com/deveshmittal/statsd-jvm-profiler
+okio,A modern I/O API for Java,Java,0,0,False,True,False,2015-11-22,2015-11-22,2015-10-28,https://github.com/deveshmittal/okio
+pollexor,Java client for the Thumbor image service which allows you to build URIs in an expressive fashion using a fluent API.,Java,0,0,False,True,False,2015-11-22,2015-11-22,2015-10-27,https://github.com/deveshmittal/pollexor
+mortar,"A simple library that makes it easy to pair thin views with dedicated controllers, isolated from most of the vagaries of the Activity life cycle.",Java,0,0,False,True,False,2015-11-22,2015-11-22,2015-10-26,https://github.com/deveshmittal/mortar
+haha,Java library to automate the analysis of Android heap dumps.,Java,0,0,False,True,False,2015-11-22,2015-11-22,2015-10-18,https://github.com/deveshmittal/haha
+protobuf-json,Protocol Buffers serialization to JSON for python,Python,0,0,False,True,False,2015-11-20,2015-11-20,2015-10-16,https://github.com/deveshmittal/protobuf-json
+oculus,The metric correlation component of Etsy's Kale system,Java,0,0,False,True,False,2015-11-22,2015-11-22,2015-10-14,https://github.com/deveshmittal/oculus
+Android-ReactiveProgramming,This is a sample app that is part of a serie of blog posts I will be writting about experiences with Reactive Programming on Android,Java,0,0,False,True,False,2016-01-26,2016-01-26,2015-09-25,https://github.com/deveshmittal/Android-ReactiveProgramming
+LOIC,An unofficial port of Low Orbit Ion Cannon to Android,Java,0,0,False,True,False,2015-11-22,2015-11-22,2015-09-24,https://github.com/deveshmittal/LOIC
+twoway-view,RecyclerView made simple,Java,0,0,False,True,False,2015-11-22,2015-11-22,2015-09-24,https://github.com/deveshmittal/twoway-view
+oschinaApp,oschina的官方app，代码寄存在oschina的git上，我转移到github上并做以修改，用来学习~,Java,0,0,False,True,False,2016-03-22,2016-03-22,2015-09-23,https://github.com/deveshmittal/oschinaApp
+konmik.github.io,Android development,HTML,0,0,False,True,False,2015-11-20,2015-11-20,2015-09-21,https://github.com/deveshmittal/konmik.github.io
+PhotoView,"Implementation of ImageView for Android that supports zooming, by various touch gestures.",Java,0,0,False,True,False,2015-09-21,2021-01-18,2015-09-18,https://github.com/deveshmittal/PhotoView
+cheesesquare,Demos the new Android Design library.,Java,0,0,False,True,False,2015-09-21,2015-09-21,2015-09-10,https://github.com/deveshmittal/cheesesquare
+philm,Movie collection and information app for Android.,Java,0,0,False,True,False,2015-09-21,2015-09-21,2015-09-09,https://github.com/deveshmittal/philm
+sticky-headers-recyclerview,Sticky Headers decorator for Android's RecyclerView,Java,0,0,False,True,False,2016-05-14,2016-05-14,2015-09-08,https://github.com/deveshmittal/sticky-headers-recyclerview
+mosby,A Model-View-Presenter library for modern Android apps,Java,0,0,False,True,False,2015-08-28,2015-08-28,2015-08-28,https://github.com/deveshmittal/mosby
+gradle-mvn-push,Helper to upload Gradle Android Artifacts to Maven repositories,,0,0,False,True,False,2015-11-22,2015-11-22,2015-08-26,https://github.com/deveshmittal/gradle-mvn-push
+ExoPlayer,An extensible media player for Android,Java,0,0,False,True,False,2015-08-15,2021-11-22,2015-08-13,https://github.com/deveshmittal/ExoPlayer
+gradle-retrolambda,"A gradle plugin for getting java lambda support in java 6, 7 and android",Groovy,0,0,False,True,False,2015-08-13,2015-08-13,2015-08-11,https://github.com/deveshmittal/gradle-retrolambda
+solutions-mobile-backend-starter-java,,Java,0,0,False,True,False,2016-01-18,2016-01-18,2015-08-06,https://github.com/deveshmittal/solutions-mobile-backend-starter-java
+download-manager,Download manager based on AOSP DM but allowing downloading to internal private storage,Java,0,0,False,True,False,2016-01-18,2016-11-19,2015-08-06,https://github.com/deveshmittal/download-manager
+TimerProgressbar,,Java,0,0,False,True,False,2016-03-28,2016-03-28,2015-07-31,https://github.com/deveshmittal/TimerProgressbar
+CircleProgress,"CircleProgress, DonutProgress, ArcProgress",Java,0,0,False,True,False,2016-03-24,2016-03-24,2015-07-21,https://github.com/deveshmittal/CircleProgress
+Calligraphy,Custom fonts in Android the easy way...,Java,0,0,False,True,False,2015-07-21,2015-07-21,2015-07-20,https://github.com/deveshmittal/Calligraphy
+dashclock,Home screen widget for Android 4.2+,Java,0,0,False,True,False,2015-11-22,2015-11-22,2015-07-20,https://github.com/deveshmittal/dashclock
+barber,A custom view styling library for Android that generates the obtainStyledAttributes() and TypedArray boilerplate code for you.,Java,0,0,False,True,False,2015-11-22,2015-11-22,2015-07-17,https://github.com/deveshmittal/barber
+AndroidRubberIndicator,A rubber indicator,Java,0,0,False,True,False,2015-07-20,2015-07-20,2015-07-13,https://github.com/deveshmittal/AndroidRubberIndicator
+FreeFlow,A layout engine for Android that decouples layouts from the View containers that manage scrolling and view recycling. FreeFlow makes it really easy to create custom layouts and beautiful transition animations as data and layouts change,Java,0,0,False,True,False,2015-07-20,2015-07-20,2015-07-02,https://github.com/deveshmittal/FreeFlow
+Apktool,A tool for reverse engineering Android apk files,Java,0,0,False,True,False,2015-07-03,2015-07-03,2015-06-29,https://github.com/deveshmittal/Apktool
+Apollo-CM,Android yacht player,Java,0,0,False,True,False,2015-07-01,2015-07-01,2015-06-26,https://github.com/deveshmittal/Apollo-CM
+java-ide-droid,JavaIDEdroid allows you to create native Android applications on Android devices,C,0,0,False,True,False,2015-11-09,2015-11-09,2015-06-24,https://github.com/deveshmittal/java-ide-droid
+Android-Mvvm,A variation of MVVM implementation for android app,Java,0,0,False,True,False,2015-11-20,2015-11-20,2015-06-23,https://github.com/deveshmittal/Android-Mvvm
+javapoet,A Java API for generating .java source files.,Java,0,0,False,True,False,2015-07-02,2015-07-02,2015-06-23,https://github.com/deveshmittal/javapoet
+AndroidAsync,"Asynchronous socket, http (client+server), websocket, and socket.io library for android. Based on nio, not threads.",Java,0,0,False,True,False,2015-06-16,2015-06-16,2015-06-12,https://github.com/deveshmittal/AndroidAsync
+RxJava,RxJava – Reactive Extensions for the JVM – a library for composing asynchronous and event-based programs using observable sequences for the Java VM.,Java,0,0,False,True,False,2015-06-15,2015-06-15,2015-06-12,https://github.com/deveshmittal/RxJava
+firebase-element,A custom element wrapper for the Firebase Web API,HTML,0,0,False,True,False,2015-06-15,2015-06-15,2015-06-09,https://github.com/deveshmittal/firebase-element
+DatePicker,Useful date picker for android,Java,0,0,False,True,False,2015-05-24,2015-05-24,2015-05-24,https://github.com/deveshmittal/DatePicker
+android,The ownCloud Android App,Java,0,0,False,True,False,2015-05-24,2015-05-24,2015-05-24,https://github.com/deveshmittal/android
+material,A library to bring Material Design UI to pre-Lolipop Android.,Java,0,0,False,True,False,2015-05-20,2015-05-20,2015-05-20,https://github.com/deveshmittal/material
+android-advancedrecyclerview,"RecyclerView extension library which provides advanced features. (ex. Google's Inbox app like swiping, Play Music app like drag and drop sorting)",Java,0,0,False,True,False,2015-06-02,2015-06-02,2015-05-20,https://github.com/deveshmittal/android-advancedrecyclerview
+Android-WizardPager,Android pager-style wizard flow sample code,Java,0,0,False,True,False,2015-06-16,2015-06-16,2015-05-05,https://github.com/deveshmittal/Android-WizardPager
+glide,An image loading and caching library for Android focused on smooth scrolling,Java,0,0,False,True,False,2015-05-03,2015-05-03,2015-05-02,https://github.com/deveshmittal/glide
+fresco,An Android library for managing images and the memory they use.,Java,0,0,False,True,False,2015-05-03,2015-05-03,2015-05-02,https://github.com/deveshmittal/fresco
+vlc,"VLC media player - All pull requests are ignored, please follow https://wiki.videolan.org/Sending_Patches_VLC/",C,0,0,False,True,False,2015-05-01,2015-05-01,2015-05-01,https://github.com/deveshmittal/vlc
+Android-ObservableScrollView,Android library to observe scroll events on scrollable views.,Java,0,0,False,True,False,2015-05-04,2015-05-04,2015-05-01,https://github.com/deveshmittal/Android-ObservableScrollView
+AdbWifi,,Java,0,0,False,True,False,2015-11-22,2015-11-22,2015-04-29,https://github.com/deveshmittal/AdbWifi
+android-priority-jobqueue,"A Job Queue specifically written for Android to easily schedule jobs (tasks) that run in the background, improving UX and application stability.",Java,0,0,False,True,False,2015-05-01,2015-05-01,2015-04-27,https://github.com/deveshmittal/android-priority-jobqueue
+hike,Hike Code base,Java,0,6,False,False,False,2016-02-02,2023-05-15,2015-04-21,https://github.com/deveshmittal/hike
+ehcache-jcache,The Ehcache implementation of JSR107 (JCACHE),Java,0,0,False,True,False,2015-06-26,2015-06-26,2015-04-20,https://github.com/deveshmittal/ehcache-jcache
+recyclerview-animators,An Android Animation library which easily add itemanimator to RecyclerView items.,Java,0,0,False,True,False,2015-08-17,2015-08-17,2015-04-13,https://github.com/deveshmittal/recyclerview-animators
+stetho,"Stetho is a debug bridge for Android applications, enabling the powerful Chrome Developer Tools and much more.",Java,0,0,False,True,False,2015-04-12,2024-07-18,2015-04-12,https://github.com/deveshmittal/stetho
+shimmer-android,"An easy, flexible way to add a shimmering effect to any view in an Android app.",Java,0,0,False,True,False,2015-04-12,2015-04-12,2015-04-10,https://github.com/deveshmittal/shimmer-android
+mdsd-android-content-provider,Automatically exported from code.google.com/p/mdsd-android-content-provider,Java,0,0,False,False,False,2015-04-07,2015-04-07,2015-04-07,https://github.com/deveshmittal/mdsd-android-content-provider
+DeckView,A ViewGroup that mimics Android Lollipop Recents screen layout.,Java,0,0,False,True,False,2015-11-25,2015-11-25,2015-04-04,https://github.com/deveshmittal/DeckView
+MaterialNavigationDrawer,Navigation Drawer Activity with material design style and simplified methods,Java,0,0,False,True,False,2015-05-04,2015-05-04,2015-04-03,https://github.com/deveshmittal/MaterialNavigationDrawer
+layer-parse-module,Creates a Layer Identity Token provider using Parse Cloud Code,JavaScript,0,0,False,True,False,2015-04-12,2017-01-26,2015-04-02,https://github.com/deveshmittal/layer-parse-module
+twitterMentionsApp,Twitter Mentions Graph app for a keyword,Java,0,0,False,False,False,2015-03-28,2015-03-28,2015-03-28,https://github.com/deveshmittal/twitterMentionsApp
+Parcel-Experiment,,Java,0,0,False,True,False,2016-02-01,2016-02-01,2015-03-25,https://github.com/deveshmittal/Parcel-Experiment
+opencsv,Automatically exported from code.google.com/p/opencsv,Java,1,1,False,False,False,2015-03-22,2015-03-23,2015-03-22,https://github.com/deveshmittal/opencsv
+ImageApplication,ImageApplication with Custom Cache implementation,Java,0,0,False,False,False,2015-03-21,2015-03-21,2015-03-21,https://github.com/deveshmittal/ImageApplication
+shelves,Automatically exported from code.google.com/p/shelves,Java,0,0,False,False,False,2015-03-21,2015-03-21,2015-03-21,https://github.com/deveshmittal/shelves
+tomahawk-android,Tomahawk's Android Music Player,Java,1,0,False,True,False,2015-03-18,2015-03-18,2015-03-18,https://github.com/deveshmittal/tomahawk-android
+android-UniversalMusicPlayer,"This sample shows how to implement an audio media app that works across multiple form factors and provide a consistent user experience on Android phones, tablets, Auto, Wear and Cast devices",Java,1,0,False,True,False,2015-03-18,2019-09-27,2015-03-16,https://github.com/deveshmittal/android-UniversalMusicPlayer
+ion,Android Asynchronous Networking and Image Loading,Java,0,0,False,True,False,2015-03-22,2015-03-22,2015-03-14,https://github.com/deveshmittal/ion
+Ollie,Compile-time active record ORM for Android,Java,0,0,False,True,False,2016-02-16,2016-02-16,2015-03-11,https://github.com/deveshmittal/Ollie
+awesome-android-ui,A curated list of awesome Android UI/UX libraries,,0,0,False,True,False,2015-03-13,2015-03-13,2015-03-11,https://github.com/deveshmittal/awesome-android-ui
+MPAndroidChart,"A powerful Android chart view / graph view library, supporting line- bar- pie- radar- and candlestick charts as well as scaling, dragging and animations.",Java,0,0,False,True,False,2015-03-10,2015-03-10,2015-03-10,https://github.com/deveshmittal/MPAndroidChart
+sms-backup-plus,"Backup Android SMS, MMS and call log to Gmail / Gcal / IMAP",Java,0,0,False,True,False,2015-03-24,2015-03-24,2015-03-06,https://github.com/deveshmittal/sms-backup-plus
+paperwork,Using scanners and OCR to grep dead trees the easy way (Linux only),Python,1,0,False,True,False,2015-03-19,2017-04-14,2015-03-05,https://github.com/deveshmittal/paperwork
+SeriesGuide,Manage (re)watching your favorite TV shows on your Android devices.,Java,0,0,False,True,False,2015-03-15,2015-03-15,2015-03-05,https://github.com/deveshmittal/SeriesGuide
+morpheus,An Android gradle plugin to transform classes via javassist.,Java,0,0,False,True,False,2015-10-25,2015-10-25,2015-03-04,https://github.com/deveshmittal/morpheus
+PmmlService,,Java,0,0,False,True,False,2015-05-10,2015-05-10,2015-03-02,https://github.com/deveshmittal/PmmlService
+cloud-cup-android,,Java,0,0,False,True,False,2015-03-22,2015-03-22,2015-02-23,https://github.com/deveshmittal/cloud-cup-android
+submit-to-appstore-objc,Checklist for iOS developer before submitting app to AppStore,,0,0,False,True,False,2015-03-17,2015-03-09,2015-02-23,https://github.com/deveshmittal/submit-to-appstore-objc
+Material-Movies,An application about movies with material design,Java,0,0,False,True,False,2015-02-08,2015-02-08,2015-02-07,https://github.com/deveshmittal/Material-Movies
+volley-extensions,"Volley Extensions v2.0.0. ( Volleyer, Volley requests, Volley caches, Volley custom views )",Java,0,0,False,True,False,2015-08-28,2015-08-28,2015-02-06,https://github.com/deveshmittal/volley-extensions
+zax,Zabbix frontend for Android,Java,0,0,False,True,False,2015-03-25,2015-03-25,2015-02-05,https://github.com/deveshmittal/zax
+ffmpeg-android,,Shell,0,0,False,True,False,2015-04-02,2026-01-28,2015-02-02,https://github.com/deveshmittal/ffmpeg-android
+android-times-square,Standalone Android widget for picking a single date from a calendar view.,Java,0,0,False,True,False,2015-02-01,2015-02-01,2015-02-02,https://github.com/deveshmittal/android-times-square
+json2view,Update native Android UI on the fly,Java,0,0,False,True,False,2015-02-02,2015-02-02,2015-02-02,https://github.com/deveshmittal/json2view
+android-floating-action-button,Floating Action Button for Android based on Material Design specification,Java,0,0,False,True,False,2015-02-01,2020-05-04,2015-02-01,https://github.com/deveshmittal/android-floating-action-button
+probe,Dissect layout traversals on Android,Java,0,0,False,True,False,2015-11-22,2015-11-22,2015-01-31,https://github.com/deveshmittal/probe
+android-layout-samples,Explorations around Android custom layouts,Java,0,0,False,True,False,2015-11-22,2015-11-22,2015-01-31,https://github.com/deveshmittal/android-layout-samples
+mixpanel-android,An Android library for Mixpanel Analytics,Java,0,0,False,True,False,2015-02-08,2015-02-08,2015-01-30,https://github.com/deveshmittal/mixpanel-android
+hugo,Annotation-triggered method call logging for your debug builds.,Java,0,0,False,True,False,2015-02-01,2015-02-01,2015-01-21,https://github.com/deveshmittal/hugo
+popcorn-android,Mirror of the Popcorn Time for Android repository on http://git.popcorntime.io/. We do not accept pull requests here.,Java,0,0,False,True,False,2015-02-01,2015-02-01,2015-01-19,https://github.com/deveshmittal/popcorn-android
+android-basic-samples,Google Play game services - Android samples,Java,0,0,False,True,False,2015-03-21,2015-03-21,2015-01-17,https://github.com/deveshmittal/android-basic-samples
+FloatingActionButton,Android floating action button,Java,0,0,False,True,False,2015-02-01,2015-02-01,2015-01-05,https://github.com/deveshmittal/FloatingActionButton
+DiskLruCache,Java implementation of a Disk-based LRU cache which specifically targets Android compatibility.,Java,0,0,False,True,False,2015-03-28,2015-03-28,2014-12-20,https://github.com/deveshmittal/DiskLruCache
+material-notes,Note-taking app with Material Design for Android,Java,1,0,False,True,False,2015-03-19,2015-03-19,2014-12-09,https://github.com/deveshmittal/material-notes
+Screeps,,JavaScript,0,0,False,True,False,2019-11-17,2019-11-17,2014-12-08,https://github.com/deveshmittal/Screeps
+LollipopRecentApps,"A demo application that shows the recently opened apps on Android Lollipop, without using deprecated API's that let 3rd party apps access recent/running apps on previous Android platforms",Java,0,0,False,True,False,2015-11-22,2015-11-22,2014-11-28,https://github.com/deveshmittal/LollipopRecentApps
+sparkey,"Simple constant key/value storage library, for read-heavy systems with infrequent large bulk inserts.",C,0,0,False,True,False,2015-03-25,2015-03-25,2014-11-26,https://github.com/deveshmittal/sparkey
+Uno,"Uno - a minimal, responsive theme for Ghost",CSS,0,0,False,True,False,2015-09-21,2017-05-04,2014-11-12,https://github.com/deveshmittal/Uno
+trace-viewer,Frontend for chrome://tracing and Android systrace.,Python,0,0,False,True,False,2014-11-11,2014-11-07,2014-11-11,https://github.com/deveshmittal/trace-viewer
+CustomWindowManager,,Java,0,0,False,False,False,2014-10-28,2014-10-28,2014-10-28,https://github.com/deveshmittal/CustomWindowManager
+JamsMusicPlayer,"A free, powerful and elegant music player for Android.",Java,0,0,False,True,False,2015-05-04,2021-02-05,2014-10-21,https://github.com/deveshmittal/JamsMusicPlayer
+Airbnb-effect,Airbnb card sliding effect impl,Java,0,0,False,False,False,2014-10-13,2014-10-13,2014-10-14,https://github.com/deveshmittal/Airbnb-effect
+FlowTextView,A wrapping TextView for Android,Java,0,0,False,True,False,2015-02-01,2015-02-01,2014-10-14,https://github.com/deveshmittal/FlowTextView
+StandOut,StandOut lets you easily create floating windows in your Android app.,Java,0,0,False,True,False,2015-11-22,2015-11-22,2014-10-03,https://github.com/deveshmittal/StandOut
+FoldableLayout,Android widgets to implement folding animation,Java,0,0,False,True,False,2014-11-04,2014-11-03,2014-09-27,https://github.com/deveshmittal/FoldableLayout
+FloatingStickies,Floating Sticky notes that stay on top of all other apps! Easily dock them to the left side to keep your screen real-estate at full potential. Useful for quick note taking. Closing a note will delete its text. All stickies are auto-saved!,Java,0,0,False,True,False,2015-11-22,2017-09-08,2014-09-27,https://github.com/deveshmittal/FloatingStickies
+iOSPrework,Learn the the good parts of iOS as fast as possible,Ruby,0,0,False,True,False,2015-03-22,2015-03-22,2014-09-25,https://github.com/deveshmittal/iOSPrework
+Subsonic,Home of the DSub Android client fork,Java,0,0,False,True,False,2014-09-25,2014-09-24,2014-09-25,https://github.com/deveshmittal/Subsonic
+linkchecker,check links in web documents or full websites,Python,0,0,False,True,False,2015-03-19,2015-03-19,2014-09-22,https://github.com/deveshmittal/linkchecker
+BaseAnimation,"BaseAnimation network Android animation set, custom controls, nearly 200 kinds of source code！ BaseAnimation, if a new version is updated automatically to remind everyone, I hope everyone will contribute their animated XML files or other source, together to create this open source app！",Java,0,0,False,True,False,2014-11-04,2014-11-04,2014-09-03,https://github.com/deveshmittal/BaseAnimation
+afterburner,A library to help other librairies getting rid of boiler plate via byte code manipulation. Works on Android too.,Java,0,0,False,True,False,2015-10-25,2015-10-25,2014-08-30,https://github.com/deveshmittal/afterburner
+AndroidViewHover,An elegant way to show your menu or messages.,Java,0,0,False,True,False,2014-11-04,2014-11-03,2014-08-27,https://github.com/deveshmittal/AndroidViewHover
+AndroidRivers,Anxiety free news reader for Android - developed using Kotlin,Java,0,0,False,True,False,2015-02-02,2015-02-02,2014-07-08,https://github.com/deveshmittal/AndroidRivers
+Oy,Yo for brown people,Java,0,0,False,True,False,2015-11-22,2015-11-22,2014-07-04,https://github.com/deveshmittal/Oy
+butterknife,"View ""injection"" library for Android.",Java,0,0,False,True,False,2015-02-01,2015-08-04,2014-06-20,https://github.com/deveshmittal/butterknife
+AndroidBinding,MVVM for Android,Java,0,0,False,True,False,2015-11-20,2015-11-20,2014-06-17,https://github.com/deveshmittal/AndroidBinding
+androiddemos,,Java,0,0,False,True,False,2015-02-02,2015-02-02,2014-06-04,https://github.com/deveshmittal/androiddemos
+ios-cheatsheet,A quick reference cheat sheet for iOS developers.,,0,0,False,True,False,2015-02-02,2015-02-01,2014-05-25,https://github.com/deveshmittal/ios-cheatsheet
+chat-heads,,Java,0,0,False,True,False,2014-10-08,2014-05-08,2014-05-08,https://github.com/deveshmittal/chat-heads
+spydroid-ipcamera,A powerful and funny android app. that streams the camera and microphone of your phone to your browser or to VLC,Java,0,0,False,True,False,2015-04-02,2015-04-02,2014-04-24,https://github.com/deveshmittal/spydroid-ipcamera
+android-websockets,WebSockets (hybi13/RFC) and socket.io client for Android,Java,0,0,False,True,False,2015-06-16,2015-06-16,2014-04-11,https://github.com/deveshmittal/android-websockets
+SpotifyTray-Android,Facebook Chatheads-like Spotify widget,Java,0,0,False,True,False,2014-10-20,2014-10-19,2014-04-06,https://github.com/deveshmittal/SpotifyTray-Android
+NbKovc,,Java,0,0,False,True,False,2017-04-15,2017-04-15,2014-03-22,https://github.com/deveshmittal/NbKovc
+GPIO-Manager,A program to manage the GPIO pins of a pcDuino,Java,0,0,False,True,False,2015-11-22,2015-11-22,2014-03-19,https://github.com/deveshmittal/GPIO-Manager
+youtubelikeapp,Youtube like list with FrameLayout,Java,0,0,False,False,False,2014-01-15,2014-02-10,2014-01-15,https://github.com/deveshmittal/youtubelikeapp
+LineProject,Comment section for android apps on an activity,Java,0,0,False,False,False,2014-01-15,2014-02-09,2014-01-15,https://github.com/deveshmittal/LineProject
+listswiper,Swiper List with Action,,0,0,False,False,False,2014-01-06,2014-04-29,2014-01-06,https://github.com/deveshmittal/listswiper
+autocomp,Trip Planning Mumbai,Java,0,0,False,False,False,2013-12-29,2014-01-07,2013-12-29,https://github.com/deveshmittal/autocomp
+tripplannermumbai,Trip Planning Mumbai,,0,0,False,False,False,2013-12-29,2014-05-30,2013-12-29,https://github.com/deveshmittal/tripplannermumbai
+Android-MonthCalendarWidget,A simple example of a responsive Month Calendar app widget for Android,Java,0,0,False,True,False,2015-11-22,2015-11-22,2013-12-06,https://github.com/deveshmittal/Android-MonthCalendarWidget
+buck,Buck: An Android (and Java!) build tool,Java,0,0,False,True,False,2015-04-12,2015-04-12,2013-11-17,https://github.com/deveshmittal/buck
+Android-ViewFlipperIndicator,Port of Jake Wharton's ViewPagerIndicator to a ViewFlipper's implementation.,Java,0,0,False,True,False,2015-02-01,2015-02-01,2013-09-26,https://github.com/deveshmittal/Android-ViewFlipperIndicator
+android-cache-lib,DiskLruCache for Android,Java,0,0,False,True,False,2015-03-25,2015-03-25,2013-09-18,https://github.com/deveshmittal/android-cache-lib
+Roundr,An Android Application that rounds the corners of the screen.,Java,0,0,False,True,False,2015-11-22,2015-11-22,2013-08-27,https://github.com/deveshmittal/Roundr
+Arduino-Touchscreen-Pattern-Unlock,Arduino touchscreen pattern unlock for doors and things,C++,0,0,False,True,False,2015-11-22,2015-11-22,2013-06-18,https://github.com/deveshmittal/Arduino-Touchscreen-Pattern-Unlock
+VolleyImageCacheExample,A basic twitter feed reader that uses Volley and DiskLRUCache to cache user profile images.,Java,0,0,False,True,False,2015-03-18,2015-03-18,2013-06-05,https://github.com/deveshmittal/VolleyImageCacheExample
+android-flip,"A component for flip animation on Android, which is similar to the effect in Flipboard iPhone/Android",Java,0,0,False,True,False,2014-01-01,2014-01-01,2013-05-07,https://github.com/deveshmittal/android-flip
+AndroidDynamicLoader,dynamic load dex and res files to android runtime. including activity and fragment loader.,Java,0,0,False,True,False,2015-06-03,2015-06-03,2013-04-25,https://github.com/deveshmittal/AndroidDynamicLoader
+PictoPlanner,An Android Application that allows easy organizing of homework and syncs to Dropbox,Java,0,0,False,True,False,2015-11-22,2015-11-22,2013-04-15,https://github.com/deveshmittal/PictoPlanner
+PortDetective,An Android Application that detects open ports on a remote or local host on an ip based network.,Java,0,0,False,True,False,2015-11-22,2015-11-22,2013-04-15,https://github.com/deveshmittal/PortDetective
+ChromeKiller,An Android Application that kills Google Chrome on PC's on the local network (installation of an external server app required),Java,0,0,False,True,False,2015-11-22,2015-11-22,2013-04-15,https://github.com/deveshmittal/ChromeKiller
+UDJ-Android-Client,The official Android app for UDJ,Java,0,0,False,True,False,2015-11-22,2015-11-22,2013-02-03,https://github.com/deveshmittal/UDJ-Android-Client
+android-viewbadger,"A simple way to ""badge"" any given Android view at runtime without having to cater for it in layout",Java,0,0,False,True,False,2015-02-02,2015-02-02,2013-01-12,https://github.com/deveshmittal/android-viewbadger
+android-launcher2,Clone of https://android.googlesource.com/platform/packages/apps/Launcher2,Java,0,0,False,True,False,2015-11-22,2015-11-22,2012-05-03,https://github.com/deveshmittal/android-launcher2
+waze,Waze source code mirror (see http://www.waze.com/wiki/index.php/Source_code ),C,0,0,False,True,False,2016-07-28,2016-07-28,2012-04-29,https://github.com/deveshmittal/waze
+ListView3d,Simple example showing the use of android.graphics.Camera to make an 3D-ListView,Java,0,0,False,True,False,2015-11-25,2015-11-25,2012-04-17,https://github.com/deveshmittal/ListView3d
+FoodForce2012,FoodForce wildly popular python game for alleviating hunger and poverty _DEVESHMITTAL,Python,1,0,False,False,False,2012-03-28,2014-02-10,2012-03-28,https://github.com/deveshmittal/FoodForce2012
+SimpleCV,The Open Source Framework for Machine Vision,Python,1,0,False,True,False,2012-03-28,2013-01-08,2012-03-28,https://github.com/deveshmittal/SimpleCV
+clojurescript,Clojure to JS compiler,Clojure,1,0,False,True,False,2012-03-28,2014-02-06,2012-03-26,https://github.com/deveshmittal/clojurescript
+Photoflake,,,1,0,False,False,False,2012-02-15,2013-12-07,2012-02-15,https://github.com/deveshmittal/Photoflake
+java-lenses,Sample implementation of functional lenses in Java,Java,0,0,False,True,False,2015-04-19,2015-04-19,2012-01-21,https://github.com/deveshmittal/java-lenses
